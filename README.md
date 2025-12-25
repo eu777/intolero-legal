@@ -1,50 +1,44 @@
 # Privacy Policy / Politique de Confidentialité - Intolero 🌿
 
-> **Last updated / Dernière mise à jour :** December 25, 2025
+**Dernière mise à jour : 25 Décembre 2025**
+
+## 🇫🇷 Français (Conformité RGPD)
+
+### 1. PRÉAMBULE
+La présente Politique de Confidentialité régit l'utilisation de l'application **Intolero**. Elle a pour but d'informer les utilisateurs sur la collecte et le traitement de leurs données, conformément au Règlement Général sur la Protection des Données (RGPD).
+
+### 2. BASE LÉGALE DU TRAITEMENT
+Le traitement des données par l'Application est fondé sur le **consentement** de l'utilisateur et sur la nécessité de fournir le service de scan et d'analyse nutritionnelle demandé.
+
+### 3. DONNÉES COLLECTÉES ET FINALITÉS
+L'Application applique le principe de minimisation :
+- **Données de Scan** : Le scan du code-barres transmet une valeur numérique anonyme à l'API tierce **Open Food Facts**. Aucune donnée nominative n'est jointe à cette requête.
+- **Profil d'Intolérances** : Vos réglages de santé sont stockés **exclusivement en local** sur votre appareil.
+- **Accès Caméra** : Utilisé uniquement pour la reconnaissance optique. Aucune image n'est enregistrée ou transmise.
+
+### 4. LIEU DE STOCKAGE ET SÉCURITÉ
+Toutes vos données (Historique et Profil) résident dans la base de données locale (**Room**) de votre téléphone. L'éditeur de l'Application n'a aucun accès technique à ces données. 
+
+### 5. VOS DROITS
+Vous disposez d'un droit d'accès et de suppression totale. Vous pouvez exercer ce droit à tout moment via le menu **Maintenance** dans les réglages, ce qui effacera définitivement toute trace de votre activité.
 
 ---
 
-## 🇫🇷 Français (RGPD)
+## 🇬🇧 English (International Standard)
 
-### 1. Responsable du traitement
-L'application **Intolero** est développée par **Enes Uyar**, basé en France. Pour toute question concernant vos données, vous pouvez nous contacter à l'adresse e-mail fournie sur la fiche du Play Store.
+### 1. INTRODUCTION
+This Privacy Policy describes how **Intolero** collects and protects your information in compliance with global privacy standards (GDPR).
 
-### 2. Données collectées et finalités
-Intolero a été conçue avec une approche "Privacy-First" :
-*   **Données de scan** : Lorsque vous scannez un code-barres, la valeur numérique est envoyée à l'API **Open Food Facts** pour identifier le produit. Cette requête est anonyme.
-*   **Données locales** : Votre historique de scan et vos préférences d'intolérances sont stockés **exclusivement sur votre appareil** (base de données locale Room). Aucune donnée de santé n'est transmise à nos serveurs.
-*   **Accès Caméra** : L'accès à la caméra est strictement limité à la lecture du code-barres. Aucune image ou vidéo n'est enregistrée.
+### 2. DATA MINIMIZATION
+Intolero is a "local-first" app. We do not require account creation and we do not collect personal identifiers (IP, Name, Location).
 
-### 3. Partage des données
-Nous ne vendons, n'échangeons, ni ne transférons vos données à des tiers. La seule communication réseau est celle nécessaire au fonctionnement de l'API Open Food Facts.
+### 3. PROCESSING & THIRD PARTIES
+- **Product Data**: Numerical barcode values are sent anonymously to the **Open Food Facts API**.
+- **Local Storage**: Preferences and history are stored **strictly on your device** (Room DB).
+- **Camera Access**: Used solely for real-time barcode recognition. No media is stored.
 
-### 4. Vos droits (RGPD)
-Conformément au Règlement Général sur la Protection des Données, vous disposez d'un droit total sur vos données :
-*   Vous pouvez supprimer votre historique à tout moment via le menu **Maintenance** dans les réglages de l'application.
-*   La suppression de l'application entraîne la suppression définitive de toutes les données locales.
+### 4. DATA SECURITY
+Your data stays on your device. Security depends on your mobile system's integrity. We do not use cloud storage for your personal profile.
 
----
-
-## 🇬🇧 English (GDPR)
-
-### 1. Data Controller
-The **Intolero** app is developed by **Enes Uyar**, based in France. For any inquiries regarding your data, please contact us via the email provided on the Play Store listing.
-
-### 2. Data Collection & Purpose
-Intolero is built with a "Privacy-First" approach:
-*   **Scanning Data**: When you scan a barcode, the numerical value is sent to the **Open Food Facts** API to retrieve product info. This process is anonymous.
-*   **Local Storage**: Your scan history and intolerance preferences are stored **strictly on your device** (local Room database). No health data is sent to our servers.
-*   **Camera Access**: Camera permission is used solely for barcode recognition. No photos or videos are stored or transmitted.
-
-### 3. Third-Party Sharing
-We do not sell, trade, or transfer your information to outside parties. Network communication is limited to fetching data from Open Food Facts.
-
-### 4. Your Rights (GDPR)
-In compliance with the General Data Protection Regulation, you have full control over your data:
-*   You can wipe your entire history at any time via the **Maintenance** menu in the app settings.
-*   Uninstalling the app will permanently delete all locally stored data.
-
----
-
-## ⚖️ Third-Party Services
-This app uses the **Open Food Facts API**. We invite you to consult their own privacy policy regarding search query processing.
+### 5. DATA CONTROL
+You have full control over your data. You can wipe your entire local database at any time through the **Maintenance** section in Settings.
